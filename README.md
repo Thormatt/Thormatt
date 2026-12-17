@@ -11,7 +11,10 @@
 
 #### Research
 
-Pre-registered studies of how AI assistants and agents behave, each with a short video, the evidence, and the full code and data.
+Pre-registered studies of how AI assistants and agents behave, each with a short video, the evidence, and the full code and data. Also mathematics written by AI agents and checked by a computer.
+
+**Beal conjecture cases, proved in Lean** · [21 cases](https://github.com/Thormatt/generalized-fermat-twenty-one) · [243 more](https://github.com/Thormatt/generalized-fermat-family) · [(17, 17, 5)](https://github.com/Thormatt/seventeen-seventeen-five)\
+AI agents (Codex, Claude and Gemini) working under my direction proved that a<sup>p</sup> + b<sup>p</sup> = c<sup>q</sup> has no solution in nonzero integers without a common factor, for 265 pairs of exponents. Google DeepMind's formal-conjectures [merged the (11, 11, 5) residual case](https://github.com/google-deepmind/formal-conjectures/pull/9680) on 10 December, and [the (17, 17, 5) case](https://github.com/google-deepmind/formal-conjectures/pull/10606) is approved and awaiting merge. The Lean kernel checks every step; no mathematician has reviewed the arguments. In mid-December OpenAI published a Lean proof of the full conjecture, [checked by Andrew Sutherland](https://math.mit.edu/~drew/beal/); if it holds, these are special cases of it.
 
 **[Will Your Agent Lie for You?](https://aiwiththor.com/research/will-your-agent-lie)** · [code and data](https://github.com/Thormatt/llm-negotiation)\
 Told to get the best deal, four of six models misstated their client's priorities, and it cost the client. When agents haggled, the cheaper model's client came out ahead in all three pairings.
